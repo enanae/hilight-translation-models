@@ -1,6 +1,6 @@
 # hilight translation models
 
-Data files for [hilight](https://github.com/enanae/hilight), a web app for reading epub books in a language you are learning. hilight can translate the sentence a word is in, on the reader's own device. This repository holds the translation models it downloads for that, one folder per language pair, served through GitHub Pages. It contains no code.
+Data files for [hilight](https://github.com/enanae/hilight), a web app for reading epub books in a language you are learning. hilight can translate the sentence a word is in, on the reader's own device. This repository holds the translation models it downloads for that, one folder per language pair, served through GitHub Pages. Every language hilight supports has a model into English here, and English has a model into Norwegian Bokmål. It contains no code.
 
 ## Whose work this is
 
@@ -24,6 +24,18 @@ If you are from Mozilla and would prefer that these files not be mirrored here, 
 | `jaen` | Japanese to English |
 | `koen` | Korean to English |
 | `zhen` | Chinese (Simplified) to English |
+| `iten` | Italian to English |
+| `pten` | Portuguese to English |
+| `nlen` | Dutch to English |
+| `sven` | Swedish to English |
+| `daen` | Danish to English |
+| `fien` | Finnish to English |
+| `plen` | Polish to English |
+| `ruen` | Russian to English |
+| `tren` | Turkish to English |
+| `hien` | Hindi to English |
+| `then` | Thai to English |
+| `vien` | Vietnamese to English |
 | `ennb` | English to Norwegian Bokmål |
 
 Each folder has a model, a lexical shortlist and one or two vocabulary files. The app's table of file names, sizes and hashes is `src/translate/models.json` in the hilight repository, and `scripts/fetch-translation-models.mjs` there fetches these files from Mozilla's source.
